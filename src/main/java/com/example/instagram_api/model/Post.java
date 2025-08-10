@@ -1,8 +1,17 @@
 package com.example.instagram_api.model;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
 import java.util.*;
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
 
 @Entity
 @Table(name="posts")
@@ -35,5 +44,5 @@ public class Post {
     )
     private Set<User> likedByUsers = new HashSet<>();
 
-    public Post() {}
+
 }

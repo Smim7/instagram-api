@@ -1,7 +1,16 @@
 package com.example.instagram_api.model;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
 import java.util.*;
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
 
 @Entity
 @Table(name="users")
@@ -18,6 +27,7 @@ public class User {
     private String bio;
     private String image;
     private String password;
+    private String gender;
 
     // Followers (many-to-many self-join)
     @ManyToMany
@@ -50,5 +60,5 @@ public class User {
     )
     private List<Post> savedPosts = new ArrayList<>();
 
-    public User() {}
+
 }

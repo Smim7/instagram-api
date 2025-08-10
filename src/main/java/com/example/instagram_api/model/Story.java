@@ -2,7 +2,16 @@ package com.example.instagram_api.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
 
 @Entity
 @Table(name="stories")
@@ -22,5 +31,5 @@ public class Story {
     private String caption;
     private LocalDateTime timestamp;
 
-    public Story() {}
+
 }
